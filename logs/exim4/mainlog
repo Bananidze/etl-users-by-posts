@@ -1,0 +1,12 @@
+2025-09-29 19:45:01 1v3Jnx-0000000000P-2k8b <= root@localhost U=root P=local S=667
+2025-09-29 19:45:01 1v3Jnx-0000000000Q-2kFb <= root@localhost U=root P=local S=665
+2025-09-29 19:45:01 1v3Jnx-0000000000S-2k82 <= root@localhost U=root P=local S=660
+2025-09-29 19:45:01 1v3Jnx-0000000000R-2kFf <= root@localhost U=root P=local S=662
+2025-09-29 19:45:01 1v3Jnx-0000000000P-2k8b => /var/mail/mail <root@localhost> R=mail4root T=address_file
+2025-09-29 19:45:01 1v3Jnx-0000000000P-2k8b Completed
+2025-09-29 19:45:04 1v3Jnx-0000000000Q-2kFb => /var/mail/mail <root@localhost> R=mail4root T=address_file
+2025-09-29 19:45:04 1v3Jnx-0000000000Q-2kFb Completed
+2025-09-29 19:45:07 1v3Jnx-0000000000R-2kFf => /var/mail/mail <root@localhost> R=mail4root T=address_file
+2025-09-29 19:45:07 1v3Jnx-0000000000R-2kFf Completed
+2025-09-29 19:45:10 1v3Jnx-0000000000S-2k82 => /var/mail/mail <root@localhost> R=mail4root T=address_file
+2025-09-29 19:45:10 1v3Jnx-0000000000S-2k82 Completed

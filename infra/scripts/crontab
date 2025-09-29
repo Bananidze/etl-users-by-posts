@@ -1,0 +1,3 @@
+# Каждую минуту запуск ETL
+* * * * * root python /app/extract.py >> /var/log/cron.log 2>&1
+* * * * * root python /app/transform.py >> /var/log/cron.log 2>&1
